@@ -65,7 +65,9 @@ function drawShelf(){
  }).join('')||'<div class="empty"><p>还没有喜欢的歌</p>点一下歌名旁的爱心，就能把它留在这里。<button data-tab="tracks">去听专辑</button></div>';
  all('[data-like]').forEach(b=>heart(b,+b.dataset.like));meter();
 }
+const albumTitle=document.title;
 function state(){
+ document.title=isPlaying()?now().name+' · Wilson 冠尊':albumTitle;
  document.body.classList.toggle('playing',isPlaying());
  const leadActive=current===0&&isPlaying();
  $('start').innerHTML=icon(leadActive?'pause':'play')+(leadActive?'暂停《我等》':'播放《我等》');
@@ -98,7 +100,6 @@ function step(delta,auto=false){
 function updateDetails(){
  const t=now();$('song').textContent=$('tsong').textContent=t.name;
  $('thumb').src=$('bigArt').src=art(t);
- document.title=t.name+' · Wilson 冠尊';
  all('.duration').forEach(n=>n.textContent=time(Math.round(t.len)));
  all('.seek').forEach(b=>b.max=t.len);
  all('[data-do=like]').forEach(b=>heart(b,current));
