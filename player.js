@@ -61,7 +61,7 @@ function drawShelf(){
  box.innerHTML=ids.map(i=>{
  const t=songs[i],clock=time(Math.round(t.len));
  if(tab==='videos')return '<button class="clip" data-video="'+i+'" aria-label="观看'+t.name+'完整版 MV"><span class="frame"><img alt="" class="poster" src="'+art(t)+'" loading="lazy"><span class="clipPlay">'+icon('play')+'</span><time>'+clock+'</time></span><span class="clipName"><small>'+t.no+'</small>'+t.name+'</span></button>';
- return '<div class="track" data-track="'+i+'"><button class="soundpick" data-song="'+i+'"><span class="num"></span><img src="'+art(t)+'" alt="" class="thumb" loading="lazy"><span>'+t.name+'</span>'+(i===0?'<em class="flag">主打曲</em>':'')+'</button><button class="filmBtn" data-video="'+i+'" aria-label="观看'+t.name+'的 MV"><span>'+icon('play')+'MV</span></button><button class="like" data-like="'+i+'"></button><span class="len">'+clock+'</span></div>'
+ return '<div class="track" data-track="'+i+'"><button class="soundpick" data-song="'+i+'"><span class="num"></span><img src="'+art(t)+'" alt="" class="thumb" loading="lazy"><span>'+t.name+'</span>'+(i===0?'<em class="flag">主打曲</em>':'')+'</button><a class="readSong" href="songs/'+t.no+'/" aria-label="《'+t.name+'》歌词与故事">歌词</a><button class="filmBtn" data-video="'+i+'" aria-label="观看'+t.name+'的 MV"><span>'+icon('play')+'MV</span></button><button class="like" data-like="'+i+'"></button><span class="len">'+clock+'</span></div>'
  }).join('')||'<div class="empty"><p>还没有喜欢的歌</p>点一下歌名旁的爱心，就能把它留在这里。<button data-tab="tracks">去听专辑</button></div>';
  all('[data-like]').forEach(b=>heart(b,+b.dataset.like));meter();
 }

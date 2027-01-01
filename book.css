@@ -1,0 +1,95 @@
+/* Album booklet and permanent song pages. */
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--g)}
+.readSong{color:#c5d4d5;line-height:44px;min-width:40px;text-align:center;font-size:.9rem}
+.sleevenotes{margin:56px auto 10px;display:grid;grid-template-columns:minmax(170px,25%) 1fr;gap:6%;align-items:center}
+.sleevenotes>img{width:100%;box-shadow:0 20px 34px #0003}
+.sleevenotes h2,.textnotes h2{font:500 1.7rem/1.5 var(--serif)}
+.sleevenotes p,.textnotes p{color:#c5d3d8;line-height:1.97;max-width:43em}
+.sleevenotes h2+p{margin:12px 0 20px}
+.sleevenotes details{border-top:1px solid var(--line)}
+.sleevenotes summary{cursor:pointer;padding:13px 0;color:var(--white)}
+.sleevenotes details p{margin-bottom:12px}
+.sleevenotes summary::marker,.sleevenotes p a,.songpath a{color:var(--g)}
+.sleevenotes p a{border-bottom:1px solid #ffdfa970}
+body.single{padding:0 0 calc(42px + var(--safe));background:radial-gradient(ellipse 64% 740px at 32% 15%,#174454,transparent),var(--ink);min-height:100vh}
+.single .wrap{max-width:1050px}
+.single .top{height:84px;border-bottom:1px solid var(--line)}
+.single .top img{width:121px}
+.single .top a{display:flex;align-items:center;gap:14px;color:var(--g);min-height:44px}
+.single .top span{font-size:1rem;color:var(--white)}
+.single .top button{font-size:.94rem;padding:0 14px;border:1px solid #eddfc769;border-radius:22px;height:38px;gap:8px}
+.single .top svg{width:18px}
+.feature{display:grid;align-items:center;grid-template-columns:minmax(275px,38%) minmax(0,1fr);gap:clamp(40px,7vw,115px);margin:42px auto 60px}
+.single video{width:100%;max-height:min(72vh,689px);max-height:min(72svh,689px);display:block;aspect-ratio:9/16;object-fit:contain;border-radius:10px;background:#04151c;box-shadow:0 18px 50px #0003}
+.single .watch{min-width:0;justify-self:center;width:min(100%,40.5svh,388px);position:relative}
+.single h1{position:static;width:auto;margin:12px 0 12px -.05em;padding:0;font:500 clamp(2.3rem,4.45vw,4.5rem)/1.24 var(--serif);letter-spacing:.04em;color:#fff5e4}
+.single .artist{color:#c9d7da;font-size:1rem;letter-spacing:.02em}
+.single .albumlink{display:inline-flex;gap:12px;align-items:center;font-size:.94rem;letter-spacing:.04em;color:var(--g);min-height:32px}
+.single .albumlink:before{content:"";width:26px;height:2px;background:#ec6644}
+.single .dek{margin:22px 0 30px;color:#d7e4e4;font-family:var(--serif);line-height:1.9;font-size:clamp(1.1rem,1.45vw,1.35rem);max-width:24em}
+.listen{margin:0 auto 0 0;max-width:500px}
+.listen label{color:#efdfbd;display:block;margin-bottom:10px;font-size:.94rem}
+.single audio{display:block;width:100%;height:44px}
+.single .entrylinks{display:flex;gap:26px;margin-top:21px}
+.entrylinks a{color:var(--g);padding:8px 0;min-height:44px;border-bottom:1px solid #ffdfa960}
+.pageWords{display:grid;grid-template-columns:1.12fr 1fr;gap:9%;border-top:1px solid var(--line);padding-top:48px}
+.textnotes{align-self:start;position:sticky;top:32px}
+.textnotes p{margin:10px 0 34px}
+.textnotes h3{font-weight:500;font-size:1.05rem;margin:26px 0 0}
+.textnotes .songpath{display:grid;gap:3px;padding-top:24px;border-top:1px solid var(--line)}
+.songpath a{display:flex;align-items:center;min-height:44px;gap:16px}
+.songpath span{font-size:.94rem;color:var(--dim);min-width:54px}
+.textnotes .note{font:1.15rem/1.8 var(--serif);color:var(--g);margin:28px 0 12px}
+.single #lyrics{scroll-margin-top:18px}
+#lyrics h2{font:500 1.7rem/1.5 var(--serif)}
+#lyrics .credit{color:var(--dim);margin:6px 0 20px;font-size:.94rem}
+.verse{margin-bottom:20px}
+.verse button{display:block;line-height:1.9;padding:6px 0;font-size:1.0625rem;text-align:left;color:#d3e0df}
+.verse button.active,.verse button:hover{color:var(--g);text-decoration:underline;text-underline-offset:6px}
+.single #phControls{display:none}
+.backlink{display:inline-block;color:var(--g);margin:16px 0;min-height:44px}
+.single audio:focus-visible,.single video:focus-visible{outline:2px solid var(--g)}
+#copyPlace{color:var(--white);background:#1a475b;padding:14px 20px;border-radius:10px;z-index:8;position:fixed;top:65px;right:6%;max-width:86vw;overflow-wrap:anywhere}
+@media(max-width:840px){
+ .sleevenotes{gap:26px}
+ .feature{grid-template-columns:35% minmax(0,1fr);gap:6%}
+ .single h1{font-size:2.45rem}
+ .single .dek{font-size:1.125rem}
+ .pageWords{gap:6%}
+}
+@media(max-width:680px){
+ .sleevenotes{display:block;margin-top:40px}
+ .sleevenotes>img{float:right;width:26%;margin:4px 0 14px 16px}
+ .sleevenotes h2,.textnotes h2,#lyrics h2{font-size:1.46rem}
+ .sleevenotes details{clear:both}
+ .readSong{font-size:.83rem;min-width:38px}
+ .single .top{height:66px}
+ .single .top img{width:95px}
+ .single .top span{font-size:.94rem}
+ .single .top a{gap:8px}
+ .single .top button{height:35px;font-size:.86rem}
+ .feature{display:flex;flex-direction:column;align-items:stretch;gap:22px;margin:22px 0 32px}
+ .intro{display:contents}
+ .single .identity{order:1}
+ .listen{order:2;width:100%;max-width:none;margin-top:-4px}
+ .single .watch{order:3;align-self:center;width:min(100%,33svh,325px)}
+ .single video{max-height:59svh}
+ .single .albumlink{font-size:.875rem}
+ .single h1{font-size:clamp(2.05rem,9vw,3.5rem);margin:4px 0 8px}
+ .single .artist{font-size:.93rem}
+ .single .dek{display:none}
+ .listen label{display:none}
+ .single .entrylinks{order:4;justify-content:center;margin:0}
+ .pageWords{display:flex;flex-direction:column;gap:28px;padding-top:30px}
+ .textnotes{position:static}
+ .single #phControls{display:flex}
+ #phControls{flex-wrap:wrap;gap:16px;margin-top:24px}
+ .textnotes p{margin-bottom:17px}
+ .textnotes .songpath{margin-bottom:6px}
+ .verse button{font-size:1rem;width:100%;text-align:center;min-height:44px}
+ #lyrics{text-align:center}
+}
+@media(max-width:375px){.soundpick{gap:7px;font-size:.91rem}.readSong{min-width:33px}.track .filmBtn{min-width:37px}.num{min-width:15px}.track .thumb{width:36px;height:36px}}
+@media(max-width:340px){.track .thumb{width:31px;height:31px}.track .soundpick{gap:5px;font-size:.875rem}}
+
