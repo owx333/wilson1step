@@ -3,9 +3,9 @@
  <url><loc>https://guanzun.my/</loc><image:image><image:loc>https://guanzun.my/art/sleeve.jpg</image:loc></image:image></url>
  <url>
   <loc>https://guanzun.my/songs/01/</loc>
-  <image:image><image:loc>https://guanzun.my/art/02.jpg</image:loc></image:image>
+  <image:image><image:loc>https://guanzun.my/art/stills/02.jpg</image:loc></image:image>
   <video:video>
-   <video:thumbnail_loc>https://guanzun.my/art/02.jpg</video:thumbnail_loc>
+   <video:thumbnail_loc>https://guanzun.my/art/stills/02.jpg</video:thumbnail_loc>
    <video:title>Wilson 冠尊《我等》完整版 MV</video:title>
    <video:description>从天黑盼到天亮，从花开盼到花落，心上人走远了，当初约好的日子却还留在心里。歌唱到最后，目光慢慢转向那个守着承诺、把青春也等了进去的自己。</video:description>
    <video:content_loc>https://guanzun.my/cinema/02.mp4</video:content_loc>
@@ -27,9 +27,9 @@
  </url>
  <url>
   <loc>https://guanzun.my/songs/03/</loc>
-  <image:image><image:loc>https://guanzun.my/art/01.jpg</image:loc></image:image>
+  <image:image><image:loc>https://guanzun.my/art/stills/01.jpg</image:loc></image:image>
   <video:video>
-   <video:thumbnail_loc>https://guanzun.my/art/01.jpg</video:thumbnail_loc>
+   <video:thumbnail_loc>https://guanzun.my/art/stills/01.jpg</video:thumbnail_loc>
    <video:title>Wilson 冠尊《那个夜晚拥抱你》完整版 MV</video:title>
    <video:description>路口的两个人都舍不得走，谁也没开口挽留，一句保重就成了告别。后来换了许多座城市，每次抬头看月亮，心里还是会把那个夜晚重新过一遍。</video:description>
    <video:content_loc>https://guanzun.my/cinema/01.mp4</video:content_loc>

@@ -145,7 +145,7 @@ function load(i,m,at=0,play=true){
  prior.pause();media=m;current=i;
  if(m!==prior){prior.removeAttribute('src');prior.load()}
  const src=url(now(),m);
- if(m===v)v.poster=art(now());
+ if(m===v)v.poster=+now().n<=2?'art/stills/'+now().n+'.jpg':art(now());
  if(m.getAttribute('src')!==src||m.error){m.src=src;m.load()}
  const expected=Math.max(0,Math.min(now().len-.05,at));
  if(m.readyState>=1||expected>0)try{m.currentTime=expected}catch{}
